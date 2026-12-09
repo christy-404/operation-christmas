@@ -1,0 +1,259 @@
+/*
+ * Operation Christmas — Homepage
+ * A quiet, editorial Christmas atmosphere. This file styles only #home.
+ */
+
+.hero-section {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(580px, calc(100svh - var(--nav-height)), 920px);
+  padding: clamp(4.5rem, 9vh, 7rem) clamp(1.25rem, 4vw, 3rem);
+  overflow: hidden;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 43%, rgba(44, 91, 63, 0.56) 0%, rgba(23, 57, 40, 0.23) 43%, transparent 69%),
+    radial-gradient(ellipse at 50% 100%, rgba(194, 158, 83, 0.085) 0%, transparent 43%),
+    linear-gradient(132deg, #091e17 0%, #102b20 48%, #0a2119 100%);
+}
+
+/* Soft light and a restrained scatter of distant winter lights. */
+.hero-section::before,
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-section::before {
+  background:
+    radial-gradient(ellipse 34% 46% at 50% 46%, rgba(225, 194, 125, 0.105), transparent 100%),
+    radial-gradient(ellipse 70% 65% at 50% 50%, transparent 35%, rgba(2, 13, 9, 0.29) 100%);
+  animation: heroLightBreath 11s ease-in-out infinite alternate;
+}
+
+.hero-section::after {
+  opacity: 0.36;
+  background-image:
+    radial-gradient(1.5px 1.5px at 10% 19%, rgba(240, 224, 184, 0.8) 98%, transparent),
+    radial-gradient(1px 1px at 20% 72%, rgba(240, 224, 184, 0.72) 98%, transparent),
+    radial-gradient(1.4px 1.4px at 31% 28%, rgba(240, 224, 184, 0.7) 98%, transparent),
+    radial-gradient(1px 1px at 42% 84%, rgba(240, 224, 184, 0.62) 98%, transparent),
+    radial-gradient(1.5px 1.5px at 58% 17%, rgba(240, 224, 184, 0.72) 98%, transparent),
+    radial-gradient(1px 1px at 69% 69%, rgba(240, 224, 184, 0.72) 98%, transparent),
+    radial-gradient(1.5px 1.5px at 82% 34%, rgba(240, 224, 184, 0.72) 98%, transparent),
+    radial-gradient(1px 1px at 91% 79%, rgba(240, 224, 184, 0.7) 98%, transparent);
+  background-size: 100% 100%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 21; /* Stay above the shared snowfall canvas; keep flakes behind the text. */
+  display: flex;
+  width: min(100%, 850px);
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.hero-crest {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0 0 1.8rem;
+  color: var(--gold-light);
+}
+
+.hero-crest-line {
+  display: block;
+  width: clamp(42px, 7vw, 82px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(221, 194, 133, 0.7));
+}
+
+.hero-crest-line:last-child {
+  transform: rotate(180deg);
+}
+
+.hero-crest-symbol {
+  font-size: 1.25rem;
+  line-height: 1;
+  text-shadow: 0 0 17px rgba(228, 199, 132, 0.6);
+  animation: heroSymbolGlow 5s ease-in-out infinite;
+}
+
+.hero-eyebrow {
+  margin: 0 0 1rem;
+  color: #d8bd7c;
+  font-size: 0.67rem;
+  letter-spacing: 0.24em;
+}
+
+.hero-section h1 {
+  max-width: 100%;
+  margin: 0;
+  color: #f7f0df;
+  font-family: var(--font-serif);
+  font-size: clamp(3.35rem, 8.4vw, 7rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  text-shadow: 0 8px 40px rgba(0, 0, 0, 0.16);
+}
+
+.hero-section h1 span {
+  display: inline-block;
+  margin-left: 0.045em;
+  color: #d4b46b;
+}
+
+.hero-copy {
+  width: min(100%, 560px);
+  margin: 1.6rem auto 2.15rem;
+  color: rgba(238, 236, 223, 0.84);
+  font-family: var(--font-serif);
+  font-size: clamp(1.12rem, 1.9vw, 1.34rem);
+  font-weight: 400;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.hero-button {
+  display: inline-flex;
+  min-width: 190px;
+  min-height: 54px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 0.9rem 1.7rem;
+  border: 1px solid rgba(242, 221, 169, 0.48);
+  background: linear-gradient(135deg, #d8bd78 0%, #c5a65d 100%);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.18), 0 0 0 5px rgba(211, 182, 111, 0.055);
+  color: #1c271d;
+  transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease;
+}
+
+.hero-button span {
+  font-size: 1rem;
+  transition: transform 220ms ease;
+}
+
+.hero-button:hover,
+.hero-button:focus-visible {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #ead69e 0%, #d4b66f 100%);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22), 0 0 0 6px rgba(211, 182, 111, 0.09);
+}
+
+.hero-button:hover span {
+  transform: translateY(3px);
+}
+
+.hero-bottom-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin: clamp(2.6rem, 6vh, 4rem) 0 0;
+  color: rgba(205, 211, 195, 0.62);
+  font-family: var(--font-ui);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  line-height: 1.5;
+}
+
+.hero-bottom-note span {
+  color: #c9aa61;
+  font-size: 0.7rem;
+}
+
+@keyframes heroLightBreath {
+  from { opacity: 0.68; }
+  to { opacity: 1; }
+}
+
+@keyframes heroSymbolGlow {
+  0%, 100% { opacity: 0.72; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@media (max-width: 760px) {
+  .hero-section {
+    min-height: max(590px, calc(100svh - var(--nav-height)));
+    padding: 4.5rem 1.2rem 3.5rem;
+  }
+
+  .hero-crest {
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-eyebrow {
+    max-width: 270px;
+    font-size: 0.61rem;
+    letter-spacing: 0.19em;
+  }
+
+  .hero-section h1 {
+    max-width: 650px;
+    font-size: clamp(3.15rem, 11.2vw, 5.3rem);
+    line-height: 0.98;
+  }
+
+  .hero-copy {
+    max-width: 470px;
+    margin-top: 1.3rem;
+    margin-bottom: 1.8rem;
+    font-size: 1.13rem;
+    line-height: 1.6;
+  }
+
+  .hero-bottom-note {
+    margin-top: 3rem;
+    font-size: 0.53rem;
+    letter-spacing: 0.14em;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-section {
+    min-height: max(560px, calc(100svh - var(--nav-height)));
+    padding-inline: 1rem;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.85rem, 11.4vw, 3.65rem);
+    letter-spacing: -0.04em;
+  }
+
+  .hero-copy {
+    max-width: 340px;
+    font-size: 1.06rem;
+  }
+
+  .hero-button {
+    min-width: 180px;
+  }
+
+  .hero-bottom-note {
+    gap: 0.45rem;
+    font-size: 0.47rem;
+    letter-spacing: 0.1em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section::before,
+  .hero-crest-symbol {
+    animation: none;
+  }
+
+  .hero-button,
+  .hero-button span {
+    transition: none;
+  }
+}

@@ -1,0 +1,6 @@
+/*
+ * Compatibility note:
+ * The final reveal crossfade and greeting-card layout are now included at the
+ * end of css/main.css. This file is intentionally empty to avoid reintroducing
+ * the old video-only fade that exposed the green overlay.
+ */

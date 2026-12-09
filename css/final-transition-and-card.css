@@ -1,0 +1,70 @@
+/* Replace the old upward reveal with a clean cross-fade to the already-visible page. */
+.video-reveal {
+  opacity: 1;
+  transform: none !important;
+  transition: opacity 650ms ease !important;
+}
+
+.video-reveal.is-sliding-away {
+  transform: none !important;
+}
+
+.video-reveal.is-fading-to-page {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.video-reveal__media {
+  display: block;
+  opacity: 1;
+  transition: opacity 1500ms ease;
+}
+
+.video-reveal__media.is-fading {
+  opacity: 0;
+}
+
+/* Keep the envelope and the opened letter in normal vertical flow.
+   This prevents the letter from covering the section heading. */
+.envelope-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  min-height: 0;
+  height: auto;
+  max-width: 640px;
+  margin: 1rem auto;
+  perspective: none;
+}
+
+.greeting-card {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  display: block;
+  width: min(88vw, 600px);
+  max-width: 600px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  text-align: center;
+}
+
+.greeting-card h3,
+.greeting-card p,
+.greeting-card .card-rule,
+.greeting-card .card-year {
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-reveal,
+  .video-reveal__media {
+    transition-duration: 1ms !important;
+  }
+}
+
+.greeting-card[hidden] {
+  display: none !important;
+}

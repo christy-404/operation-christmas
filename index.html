@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10271f">
+  <meta name="description" content="A small Christmas mystery is waiting to be opened.">
+  <title>The Mystery Christmas Friend — 2026</title>
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/newspaper.css">
+  <link rel="stylesheet" href="css/verification.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <link rel="stylesheet" href="css/device-layout.css">
+</head>
+<body>
+  <a class="skip-link" href="#code-desk">Skip to code entry</a>
+  <div class="snow-layer" aria-hidden="true"><canvas id="snowfall-canvas"></canvas></div>
+  <div id="live-region" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+
+  <main id="site-main">
+  <section id="entrance" class="phase phase--entrance" aria-label="Christmas newspaper entrance">
+    <div class="paper-shell">
+      <header class="paper-header">
+        <div class="paper-meta"><span>VOL. 01 · SPECIAL EDITION</span><span>THE NORTH POLE · DECEMBER 2026</span><span>PRICE: ONE CHRISTMAS WISH</span></div>
+        <div class="masthead-row">
+          <div class="masthead-mark" aria-hidden="true">❄</div>
+          <div class="masthead-copy">
+            <p class="eyebrow">THE OFFICIAL FESTIVE DISPATCH</p>
+            <h1 class="paper-title">The North Pole Chronicle</h1>
+            <p class="paper-subtitle">News from the most wonderful corner of winter</p>
+          </div>
+          <button class="postage-stamp" id="secret-stamp" type="button" aria-label="Open a hidden Christmas message">
+            <span>★</span><b>SPECIAL<br>DELIVERY</b><small>2026</small>
+          </button>
+        </div>
+        <div class="paper-rule paper-rule--double"></div>
+        <p class="paper-date"><span>CHRISTMAS SPECIAL</span><span>ISSUED WITH A LITTLE MYSTERY</span><span>NO. 025</span></p>
+        <div class="paper-rule"></div>
+      </header>
+
+      <div class="paper-content">
+        <section class="newspaper-lead" aria-labelledby="lead-title">
+          <div class="lead-copy">
+            <p class="section-kicker">EXTRA · EXTRA · READ ALL ABOUT IT</p>
+            <h2 id="lead-title">A Christmas Mystery Has Arrived</h2>
+            <p class="lead-deck">A curious little delivery has travelled all the way from the North Pole. Its intended reader is just one scan away from discovering what is inside.</p>
+            <p class="byline">By the Chronicle's very unofficial festive correspondent</p>
+          </div>
+          <div class="lead-art" role="img" aria-label="Decorative illustration of a wrapped Christmas present beneath a winter star">
+            <div class="moon"></div><div class="pine pine--one"></div><div class="pine pine--two"></div><div class="gift gift--one"></div><div class="gift gift--two"></div><div class="art-star">✦</div>
+            <span class="art-caption">A SPECIAL DELIVERY, 2026</span>
+          </div>
+        </section>
+
+        <section class="headline-grid" aria-label="Other North Pole headlines">
+          <article class="headline-card"><span class="headline-label">NORTH POLE WATCH</span><h3>Workshop Reports Record Levels of Cheer</h3><p>Elves confirm that the final wrapping shift is officially underway.</p></article>
+          <article class="headline-card"><span class="headline-label">WEATHER DESK</span><h3>Snowfall Expected, Wonder Guaranteed</h3><p>Forecasters recommend a warm drink and an unreasonable amount of twinkling lights.</p></article>
+          <article class="headline-card"><span class="headline-label">CLASSIFIEDS</span><h3>One Reader, One Secret, One Christmas</h3><p>A small mystery awaits its rightful reader. Details remain sealed.</p></article>
+        </section>
+
+        <section class="carousel-section" aria-labelledby="carousel-heading">
+          <div class="section-heading section-heading--paper"><span></span><h2 id="carousel-heading">LATEST FROM THE NORTH POLE</h2><span></span></div>
+          <div class="carousel" id="newspaper-carousel" aria-roledescription="carousel" aria-label="North Pole headlines">
+            <div class="carousel-window">
+              <div class="carousel-track">
+                <article class="carousel-slide is-active" aria-label="Slide 1 of 3"><span class="slide-index">01 / 03</span><p class="slide-tag">FESTIVE BULLETIN</p><h3>Santa's List Has One More Mystery</h3><p>Sources confirm that a special message has been prepared and sealed for delivery.</p></article>
+                <article class="carousel-slide" aria-label="Slide 2 of 3" hidden><span class="slide-index">02 / 03</span><p class="slide-tag">WORKSHOP UPDATE</p><h3>Elves Approve the Final Ribbon</h3><p>Gold, green and a little Christmas red have been selected for this year's special dispatch.</p></article>
+                <article class="carousel-slide" aria-label="Slide 3 of 3" hidden><span class="slide-index">03 / 03</span><p class="slide-tag">BREAKING FESTIVE NEWS</p><h3>A Certain QR Code Is Making the Rounds</h3><p>Readers are advised to follow the trail and see where the story leads.</p></article>
+              </div>
+            </div>
+            <div class="carousel-controls">
+              <button class="icon-button" type="button" data-carousel="prev" aria-label="Previous headline">←</button>
+              <div class="carousel-dots" data-carousel="dots" aria-label="Choose a headline"></div>
+              <button class="icon-button" type="button" data-carousel="next" aria-label="Next headline">→</button>
+              <button class="text-button" type="button" data-carousel="pause" aria-pressed="false">Pause</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="paper-bottom-grid">
+          <article class="small-column"><span class="headline-label">A NOTE FROM THE EDITOR</span><h3>Some stories are better opened than read about.</h3><p>This is one of them. Keep this edition safe, follow the instructions below, and enjoy the little surprise prepared for you.</p></article>
+          <article class="dispatch-seal"><span class="seal-star">✦</span><span>NORTH POLE</span><strong>SEALED<br>WITH CHEER</strong><small>DEC · 2026</small></article>
+          <article class="small-column"><span class="headline-label">SPECIAL INSTRUCTIONS</span><h3>To the curious reader</h3><p>When you are ready, continue to the code desk. The next page of this story is waiting.</p></article>
+        </section>
+
+        <div class="paper-cta-row"><p>THE STORY CONTINUES BELOW</p><a class="button button--paper" href="#code-desk">Continue to code desk <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <footer class="paper-footer"><span>THE NORTH POLE CHRONICLE</span><span>PRINTED WITH FESTIVE INTENTIONS</span><span>END OF FRONT PAGE</span></footer>
+    </div>
+
+    <section id="code-desk" class="code-desk" aria-labelledby="code-title">
+      <div class="code-desk-inner">
+        <p class="eyebrow">A SPECIAL DELIVERY AWAITS</p>
+        <h2 id="code-title">Before the next chapter...</h2>
+        <p class="code-intro">The Chronicle has left a little lock on this story. Enter the code you were given to open your Christmas surprise.</p>
+        <div class="countdown-panel" aria-label="Christmas countdown">
+          <p class="countdown-label" id="countdown-message">COUNTING DOWN TO CHRISTMAS</p>
+          <div class="countdown-units" id="countdown-units">
+            <div class="countdown-unit"><strong data-unit="days">--</strong><span>Days</span></div>
+            <div class="countdown-unit"><strong data-unit="hours">--</strong><span>Hours</span></div>
+            <div class="countdown-unit"><strong data-unit="minutes">--</strong><span>Minutes</span></div>
+            <div class="countdown-unit"><strong data-unit="seconds">--</strong><span>Seconds</span></div>
+          </div>
+        </div>
+        <form id="passcode-form" class="passcode-form" novalidate>
+          <label for="passcode-input">YOUR CHRISTMAS CODE</label>
+          <div class="passcode-control"><input id="passcode-input" name="code" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="100" placeholder="Enter your special code" required><button class="button button--gold" id="passcode-submit" type="submit">Unlock <span aria-hidden="true">→</span></button></div>
+          <p id="passcode-status" class="form-status" role="status" aria-live="polite">Your code is checked securely by the Christmas desk.</p>
+        </form>
+        <button class="button button--outline local-preview-button" id="local-preview-button" type="button" hidden>Preview the main page locally</button>
+        <p class="small-print">A little mystery, delivered with care. No hurry — enjoy the newspaper first.</p>
+      </div>
+    </section>
+  </section>
+
+  <section id="reveal" class="video-reveal" hidden aria-label="Christmas video introduction">
+    <video
+      id="countdown-video"
+      class="video-reveal__media"
+      playsinline
+      preload="auto"
+      aria-label="Christmas countdown introduction"
+    >
+      <source src="assets/video/christmas-countdown.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section id="cinematic-video-overlay" class="cinematic-video-overlay" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Christmas surprise video">
+    <div class="cinematic-video-frame">
+      <button class="cinematic-video-close" id="cinematic-video-close" type="button" aria-label="Close video">✕ <span>Close</span></button>
+      <video id="cinematic-video" playsinline preload="none" aria-label="Christmas surprise video"></video>
+      <p class="cinematic-video-status" id="cinematic-video-status" role="status" hidden></p>
+      <button class="button button--gold cinematic-video-retry" id="cinematic-video-retry" type="button" hidden>Play video</button>
+    </div>
+  </section>
+
+  <section id="main-experience" class="phase phase--main" hidden>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+      <a class="nav-brand" href="#home">✦ <span>Christmas, 2026</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><b class="visually-hidden">Toggle navigation</b></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a><a href="#the-card">The Card</a><a href="#surprises">A Little Surprise</a><a href="#time-capsule">Time Capsule</a><a href="#final-message">Final Message</a>
+      </div>
+      <div class="audio-controls" id="audio-controls">
+        <button class="audio-toggle" id="audio-toggle" type="button" aria-pressed="false" aria-label="Turn music on">♫</button>
+        <label class="visually-hidden" for="audio-volume">Music volume</label><input id="audio-volume" type="range" min="0" max="1" step="0.05" value="0.28">
+      </div>
+    </nav>
+
+    <div id="main-content">
+      <section class="main-section hero-section" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <div class="hero-crest" aria-hidden="true">
+            <span class="hero-crest-line"></span>
+            <span class="hero-crest-symbol">✧</span>
+            <span class="hero-crest-line"></span>
+          </div>
+          <p class="eyebrow hero-eyebrow">A LITTLE SOMETHING FOR THE SEASON</p>
+          <h1 id="hero-title">Merry Christmas<span>!</span></h1>
+          <p class="hero-copy">A small corner of Christmas, filled with festive bits, little surprises and a message just for you.</p>
+          <a href="#the-card" class="button button--gold hero-button">Open your card <span aria-hidden="true">↓</span></a>
+          <p class="hero-bottom-note">MADE FOR A LITTLE CHRISTMAS MAGIC <span aria-hidden="true">✦</span> 2026</p>
+        </div>
+      </section>
+
+      <section class="main-section card-section" id="the-card">
+        <div class="section-heading"><p class="eyebrow">A NOTE FOR YOU</p><h2>The Christmas Card</h2><p>There's a little message tucked inside.</p></div>
+        <div class="envelope-stage">
+          <button class="envelope" id="envelope-button" type="button" aria-expanded="false" aria-controls="greeting-card">
+            <span class="envelope-back"></span><span class="envelope-letter">✦</span><span class="envelope-flap"></span><span class="envelope-front"></span><span class="envelope-label">OPEN ME</span>
+          </button>
+        </div>
+        <article class="greeting-card" id="greeting-card" hidden>
+          <p class="card-kicker">A LITTLE CHRISTMAS WISH</p>
+          <h3>Merry Christmas!</h3>
+          <div class="card-rule">✦</div>
+          <p id="personal-note">[PERSONAL_NOTE_TEXT_TO_BE_SUPPLIED_BY_OWNER]</p>
+          <p class="card-signature" id="card-signature">[SIGNATURE_TEXT_TO_BE_SUPPLIED_BY_OWNER]</p>
+          <span class="card-year">2026</span>
+        </article>
+        <p class="micro-copy" id="card-instruction">Tap the envelope to open your card.</p>
+      </section>
+<section class="main-section surprise-section" id="surprises">
+        <div class="section-heading"><p class="eyebrow">NOT EVERYTHING IS IN THE NEWSPAPER</p><h2>A Little Surprise</h2><p>There may be a couple of extra things hidden around here.</p></div>
+        <div class="surprise-grid">
+          <article class="surprise-card" data-surprise="note"><div class="surprise-icon surprise-icon--envelope" aria-hidden="true">✉</div><h3>A random Christmas note</h3><p id="random-message" aria-live="polite">Press the button for a little festive message.</p><button class="button button--outline" id="message-button" type="button">Pick a message</button><span class="discovered-badge" hidden>✓ Discovered</span></article>
+          <article class="surprise-card" data-surprise="gift"><div class="surprise-icon surprise-icon--gift" aria-hidden="true"><span class="gift-illustration"><i></i><b></b></span></div><h3>A wrapped surprise</h3><p id="gift-message">One small present is waiting to be opened.</p><button class="button button--outline" id="gift-button" type="button" aria-expanded="false">Open the gift</button><span class="discovered-badge" hidden>✓ Discovered</span></article>
+          <article class="surprise-card surprise-card--stamp" data-surprise="star"><div class="surprise-icon surprise-icon--star" aria-hidden="true">★</div><h3>One more little secret</h3><p id="easter-egg-message">The North Pole says hello.</p><button class="button button--outline" id="easter-egg-button" type="button">Look closer</button><span class="discovered-badge" hidden>✓ Discovered</span></article>
+        </div>
+        <div class="bonus-panel" id="bonus-panel" hidden><p class="eyebrow">SPECIAL DELIVERY</p><h3>A bonus surprise</h3><p id="bonus-copy">A little Christmas surprise, just for you.</p><p id="video-fallback" class="micro-copy" role="status" hidden></p></div>
+      </section>
+<section class="main-section capsule-section" id="time-capsule">
+        <div class="section-heading"><p class="eyebrow">A MESSAGE FOR THE FUTURE</p><h2>Christmas Time Capsule</h2><p>Write a little message to seal away for the coming year.</p></div>
+        <div class="capsule-art" aria-hidden="true"><span>✦</span><div class="capsule-shape"></div><span>✧</span></div>
+        <form class="capsule-form" id="capsule-form"><label for="capsule-message">Your message</label><textarea id="capsule-message" maxlength="500" rows="4" placeholder="Write a little note for the future..."></textarea><div class="form-row"><span id="capsule-counter">0 / 500</span><button class="button button--gold" id="capsule-submit" type="submit">Seal the capsule</button></div><p id="capsule-status" class="form-status" role="status" aria-live="polite"></p></form>
+        <div id="capsule-success" class="capsule-success" hidden><span>✦</span><p>Your message has been sealed away. Thanks for adding a little note to the future.</p></div>
+      </section>
+
+      <section class="main-section final-section" id="final-message">
+        <div class="final-ornament" aria-hidden="true">✧</div>
+        <p class="eyebrow">UNTIL THE NEXT CHRISTMAS</p><h2>That's the little mystery.</h2>
+        <p id="final-copy">[FINAL_MESSAGE_TEXT_TO_BE_SUPPLIED_BY_OWNER]</p>
+        <p class="final-signature" id="final-signature">[FINAL_MESSAGE_SIGNATURE]</p>
+        <div class="final-rule">✦</div><p class="final-footer-line">THE NORTH POLE CHRONICLE · SPECIAL EDITION 2026</p>
+      </section>
+    </div>
+    <footer class="site-footer"><span>Made with a little Christmas spirit</span><span>✦</span><span>2026</span></footer>
+  </section>
+  </main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

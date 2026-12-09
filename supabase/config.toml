@@ -1,0 +1,13 @@
+project_id = "mzkapvdioeaywrbabcia"
+
+[functions.verify-passcode]
+verify_jwt = false
+
+[functions.submit-shared-photo]
+verify_jwt = false
+
+[functions.get-shared-photo]
+verify_jwt = false
+
+[functions.submit-time-capsule]
+verify_jwt = false

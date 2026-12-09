@@ -1,0 +1,5 @@
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes cardRise{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes slowFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes glowPulse{0%,100%{filter:drop-shadow(0 0 8px #d6b66b55)}50%{filter:drop-shadow(0 0 22px #d6b66bbb)}}@keyframes capsuleSeal{0%{transform:translateY(0) rotate(0)}40%{transform:translateY(-15px) rotate(8deg)}100%{transform:translateY(0) rotate(0)}}.is-revealing{animation:riseIn .65s both}@media(prefers-reduced-motion:reduce){.hero-stars{animation:none}.envelope,.envelope-flap,.envelope-letter{transition:none}}
+
+@keyframes envelopeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes starTwinkle{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.12) rotate(8deg)}}
+@keyframes giftShake{0%,100%{transform:rotate(0)}20%{transform:rotate(-7deg)}40%{transform:rotate(6deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(3deg)}}
